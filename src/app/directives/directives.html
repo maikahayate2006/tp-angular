@@ -1,0 +1,21 @@
+<p *ngIf="isVisible">Bonjour Angular</p>
+<button (click)="toggle()">Afficher / Cacher</button>
+
+
+<ul>
+  <li *ngFor="let item of items">
+    {{ item }}
+  </li>
+</ul>
+<p [ngClass]="{active: isActive}">
+  Texte dynamique
+</p>
+<button (click)="toggle()">Changer style</button>
+<p [ngStyle]="{'color': color}">
+  Texte coloré
+</p>
+<button (click)="changeColor()">Changer couleur</button>
+<p [ngStyle]="{'color': color}">
+  Texte coloré
+</p>
+<button (click)="changeColor()">Changer couleur</button>
