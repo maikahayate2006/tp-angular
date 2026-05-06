@@ -10,7 +10,7 @@ describe('Directives', () => {
     await TestBed.configureTestingModule({
       imports: [Directives]
     })
-    .compileComponents();
+      .compileComponents();
 
     fixture = TestBed.createComponent(Directives);
     component = fixture.componentInstance;

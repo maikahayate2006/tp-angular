@@ -1,30 +1,27 @@
 import { Component } from '@angular/core';
-import {NgClass, NgIf, NgStyle} from '@angular/common';
+import { NgIf, NgForOf, NgClass, NgStyle } from '@angular/common';
 
 @Component({
   selector: 'app-directives',
-  imports: [
-    NgIf,
-    NgClass,
-    NgStyle
-  ],
+  standalone: true,
+  imports: [NgIf, NgForOf, NgClass, NgStyle],
   templateUrl: './directives.html',
-  styleUrl: './directives.css',
+  styleUrl: './directives.css'
 })
 export class Directives {
+
   isVisible = true;
+  isActive = false;
+  color = 'red';
+
+  items = ['Angular', 'React', 'Vue'];
 
   toggle() {
     this.isVisible = !this.isVisible;
+    this.isActive = !this.isActive;
   }
-
-  items = ['Angular', 'Laravel', 'Python'];
-  isActive = false;
-
-  color = 'blue';
 
   changeColor() {
-    this.color = this.color === 'blue' ? 'red' : 'green';
+    this.color = this.color === 'red' ? 'blue' : 'red';
   }
-
 }
